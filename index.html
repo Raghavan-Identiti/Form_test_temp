@@ -1,12 +1,121 @@
 <html>
 
 <head>
+		<!-- Primary Meta Tags -->
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>JoVE Coach | Master Any STEM Concept in Minutes</title>
+		<meta name="description" content="The Smarter Way to Learn STEM AI-powered STEM learning with 2-minute expert videos and instant quizzes. Trusted by 1M+ students. Try free for 7 days." />
+		<meta name="keywords" content="AI STEM learning, STEM videos, biology help, chemistry videos, physics tutorials, AI-powered quizzes, exam prep, study help, college STEM, high school science, JoVE Coach" />
+		<meta name="robots" content="index, follow" />
+		<link rel="canonical" href="https://coach.jove.com/pp" />
+
+		<!-- Open Graph / Facebook / LinkedIn -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://coach.jove.com/pp" />
+		<meta property="og:title" content="AI Powered STEM Learning | JoVE Coach" />
+		<meta property="og:description" content="AI-powered STEM learning. 2-minute expert videos. Instant quizzes. Trusted by 1M+ students at 1,800+ universities. Try free for 7 days." />
+		<meta property="og:image" content="https://coach.jove.com/pp/home-social.jpg" />
+		<meta property="og:site_name" content="JoVE Coach" />
+
+		<!-- Twitter -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:url" content="https://coach.jove.com/pp" />
+		<meta name="twitter:title" content="AI Powered STEM Learning | JoVE Coach" />
+		<meta name="twitter:description" content="AI-powered STEM learning. Expert videos. Instant quizzes. Trusted by 1M+ students. Try free for 7 days." />
+		<meta name="twitter:image" content="https://coach.jove.com/pp/home-social.jpg" />
+		<!-- <meta name="twitter:site" content="@JoVEJournal" /> -->
+
+		<!-- JSON-LD Schema -->
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "EducationalOrganization",
+				"name": "JoVE Coach",
+				"description": "AI Powered STEM Learning | Bite-sized videos and instant quizzes to help students master Biology, Chemistry, and Physics.",
+				"url": "https://coach.jove.com/pp/",
+				"logo": "./logo.svg"
+				// "sameAs": [
+				// 	"https://www.linkedin.com/company/jovecoach",
+				// 	"https://www.youtube.com/jovecoach",
+				// 	"https://www.instagram.com/jovecoach"
+				// ]
+			}
+		</script>
+
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+		<script>
+			window.onRecaptchaLoad = function () {
+				console.log("Global reCAPTCHA loaded. Finding widgets...");
+				const captchas = document.querySelectorAll(".zoho-recaptcha");
+				console.log(`Found ${captchas.length} widgets.`);
+				captchas.forEach(el => {
+					if (!el.getAttribute("widget-id")) {
+						const sitekey = el.getAttribute("data-sitekey");
+						const callback = el.getAttribute("data-callback");
+						const id = el.id;
+						console.log(`Rendering widget for ${id} with callback name: ${callback}`);
+
+						let callbackFn = callback;
+						if (typeof window[callback] === "function") {
+							console.log(`Callback function found for ${callback}`);
+							callbackFn = window[callback];
+						} else {
+							console.warn(`Callback function ${callback} NOT found on window!`);
+						}
+
+						// @ts-ignore
+						const widgetId = grecaptcha.render(el, {
+							sitekey: sitekey,
+							size: "invisible",
+							callback: callbackFn,
+						});
+						el.setAttribute("widget-id", String(widgetId));
+						console.log(`Widget rendered: ${id} -> ${widgetId}`);
+					}
+				});
+			};
+		</script>
+		<script src="https://www.google.com/recaptcha/api.js?render=explicit&onload=onRecaptchaLoad" async defer></script>
+		<!-- Google Tag Manager -->
+		<script>
+			(function (w, d, s, l, i) {
+				w[l] = w [l] || [];
+				w [l].push({
+					"gtm.start": new Date().getTime(),
+					event: "gtm.js",
+				});
+				const f = d.getElementsByTagName(s)[0];
+				const j = d.createElement(s) ;
+				const dl = l != "dataLayer" ? "&l=" + l : "";
+				j.async = true;
+				j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+
+				if (f && f.parentNode) {
+					f.parentNode.insertBefore(j, f);
+				} else {
+					// fallback: append to <head>
+					d.head.appendChild(j);
+				}
+			})(window, document, "script", "dataLayer", "GTM-MCSS2G35");
+		</script>
+		<!-- End Google Tag Manager -->
+
     <meta charset="UTF-8">
     <title>Students - Gen LP</title>
     <link href="css/form.css" rel="stylesheet" type="text/css">
     <script src="js/validation.js"></script>
     <style>
         /* $Id: $ */
+        	html,
+	body {
+		margin: 0;
+		font-family: "Inter", "san-serif";
+		scroll-behavior: smooth;
+	}
 .zf-normalText {
 	font-size:13px;
 	line-height:1.5;
@@ -64,11 +173,11 @@
     border-radius: 15px !important;
     padding: 40px 70px 20px 70px !important;
     position: relative !important;
-    background-image: url(/cardBg.svg) !important;
+    background-image: url(cardBg.svg) !important;
     background-position: right center !important;
     background-repeat: no-repeat !important;
     background-size: contain !important;
-    min-height: 360px !important;
+    max-height: 360px !important;
 }
 
 
